@@ -1,7 +1,7 @@
 
-## Create: Cultivation 配方数据
+## Create: Cultivation Craft 配方数据
 
-欢迎来到 Create: Cultivation 的配方指南！本模组的配方由数据驱动，你可以通过创建数据包来添加、修改或删除配方。
+欢迎来到 Create: Cultivation Craft 的配方指南！本模组的配方由数据驱动，你可以通过创建数据包来添加、修改或删除配方。
 
 本模组主要有两种类型的栽培配方：
 
